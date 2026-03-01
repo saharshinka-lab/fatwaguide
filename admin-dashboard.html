@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ایڈمن ڈیش بورڈ - فتویٰ گائیڈ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        :root {
+            --primary: #0f172a;
+            --secondary: #0b7a4b;
+            --bg-light: #f1f5f9;
+            --text-main: #1e293b;
+        }
+
+        body {
+            font-family: 'Noto Nastaliq Urdu', serif;
+            background-color: var(--bg-light);
+            color: var(--text-main);
+        }
+
+        .font-ui {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="flex min-h-screen antialiased bg-slate-50">
+
+    <!-- Sidebar -->
+    <aside class="w-64 bg-slate-900 text-slate-300 flex flex-col hidden md:flex shrink-0">
+        <div class="h-20 flex items-center px-6 border-b border-slate-800 bg-slate-950">
+            <div class="text-xl font-bold text-white tracking-wider flex items-center gap-3">
+                <div
+                    class="w-8 h-8 rounded-full bg-emerald-600 flex items-center justify-center text-sm font-ui border border-emerald-400 text-emerald-50">
+                    ف</div>
+                فتویٰ گائیڈ
+            </div>
+        </div>
+
+        <nav class="flex-1 px-4 py-8 space-y-2">
+            <a href="#"
+                class="flex items-center gap-3 px-4 py-3 bg-emerald-600 text-white rounded-lg transition font-bold shadow-lg shadow-emerald-900/20">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z">
+                    </path>
+                </svg>
+                ڈیش بورڈ
+            </a>
+
+            <a href="#" class="flex items-center gap-3 px-4 py-3 hover:bg-slate-800 rounded-lg transition">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z">
+                    </path>
+                </svg>
+                موصولہ سوالات
+                <span class="bg-red-500 text-white text-xs font-ui px-2 py-0.5 rounded-full mr-auto">12</span>
+            </a>
+
+            <a href="#" class="flex items-center gap-3 px-4 py-3 hover:bg-slate-800 rounded-lg transition">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4">
+                    </path>
+                </svg>
+                منظوری کے منتظر
+            </a>
+
+            <a href="#"
+                class="flex items-center gap-3 px-4 py-3 hover:bg-slate-800 rounded-lg transition text-slate-400">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z">
+                    </path>
+                </svg>
+                سیکیورٹی ڈائجسٹ
+            </a>
+        </nav>
+
+        <div class="p-4 border-t border-slate-800">
+            <div class="flex items-center gap-3 px-4 py-2">
+                <div class="w-8 h-8 rounded-full bg-slate-700 flex items-center justify-center font-ui text-sm">م</div>
+                <div class="text-sm">
+                    <div class="font-bold text-white">مفتی محمد الیاس</div>
+                    <div class="text-slate-500 font-ui text-xs">Super Admin</div>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Main View -->
+    <main class="flex-1 flex flex-col min-w-0">
+
+        <!-- Header -->
+        <header class="h-20 bg-white border-b border-slate-200 flex items-center justify-between px-8">
+            <h1 class="text-2xl font-bold text-slate-800">تجزیاتی رپورٹ (Analytics)</h1>
+            <div class="flex items-center gap-4">
+                <button class="relative p-2 text-slate-400 hover:text-slate-600">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9">
+                        </path>
+                    </svg>
+                    <span
+                        class="absolute top-1.5 right-1.5 w-2.5 h-2.5 bg-red-500 border-2 border-white rounded-full"></span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Dashboard Content -->
+        <div class="p-8 flex-1 overflow-auto">
+
+            <!-- Stats Row -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8 font-ui">
+
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                    <div class="text-slate-500 text-sm mb-2 font-noto">کل ملاحظات (Views)</div>
+                    <div class="text-3xl font-bold text-slate-800 mb-2">124,592</div>
+                    <div class="text-sm font-medium text-emerald-600 flex items-center gap-1">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path>
+                        </svg>
+                        +12% <span class="text-slate-400 font-noto mr-1">پچھلے مہینے سے</span>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                    <div class="text-slate-500 text-sm mb-2 font-noto">نئے سوالات (اس ہفتے)</div>
+                    <div class="text-3xl font-bold text-slate-800 mb-2">145</div>
+                    <div class="text-sm font-medium text-emerald-600 flex items-center gap-1">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path>
+                        </svg>
+                        +5% <span class="text-slate-400 font-noto mr-1">پچھلے ہفتے سے</span>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                    <div class="text-slate-500 text-sm mb-2 font-noto">منظوری کے منتظر (Pending)</div>
+                    <div class="text-3xl font-bold text-amber-500 mb-2">32</div>
+                    <div class="text-sm font-medium text-slate-400 font-noto">AI ڈرافٹ مکمل</div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                    <div class="text-slate-500 text-sm mb-2 font-noto">شائع شدہ فتاویٰ (Total)</div>
+                    <div class="text-3xl font-bold text-slate-800 mb-2">4,890</div>
+                    <div class="text-sm font-medium text-slate-400 font-noto">سسٹم میں موجود</div>
+                </div>
+
+            </div>
+
+            <!-- Charts Section -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
+
+                <!-- Main Chart -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm lg:col-span-2">
+                    <h3 class="text-lg font-bold text-slate-800 mb-6 border-b pb-4">مقبول ترین زمرہ جات (Top Categories)
+                    </h3>
+                    <div class="h-64 flex items-end justify-between px-2 gap-4 rtl:flex-row-reverse" dir="ltr">
+                        <!-- CSS Bar Chart Mockup (Dir=LTR for standard chart look) -->
+                        <div class="w-full h-full flex flex-col justify-end group">
+                            <div
+                                class="bg-emerald-100 hover:bg-emerald-200 rounded-t-lg transition-all h-[80%] relative">
+                                <span
+                                    class="absolute -top-6 left-1/2 -translate-x-1/2 font-ui text-sm text-emerald-700 font-bold opacity-0 group-hover:opacity-100 transition">80%</span>
+                            </div>
+                            <div class="text-center mt-3 text-sm font-noto text-slate-500">عبادات</div>
+                        </div>
+                        <div class="w-full h-full flex flex-col justify-end group">
+                            <div
+                                class="bg-emerald-500 hover:bg-emerald-400 rounded-t-lg transition-all h-[65%] relative shadow-lg shadow-emerald-500/20">
+                                <span
+                                    class="absolute -top-6 left-1/2 -translate-x-1/2 font-ui text-sm text-emerald-700 font-bold opacity-0 group-hover:opacity-100 transition">65%</span>
+                            </div>
+                            <div class="text-center mt-3 text-sm font-noto text-slate-500 font-bold text-slate-800">
+                                معاملات</div>
+                        </div>
+                        <div class="w-full h-full flex flex-col justify-end group">
+                            <div class="bg-slate-200 hover:bg-slate-300 rounded-t-lg transition-all h-[45%] relative">
+                                <span
+                                    class="absolute -top-6 left-1/2 -translate-x-1/2 font-ui text-sm text-slate-600 font-bold opacity-0 group-hover:opacity-100 transition">45%</span>
+                            </div>
+                            <div class="text-center mt-3 text-sm font-noto text-slate-500">عقائد</div>
+                        </div>
+                        <div class="w-full h-full flex flex-col justify-end group">
+                            <div class="bg-slate-100 hover:bg-slate-200 rounded-t-lg transition-all h-[30%] relative">
+                                <span
+                                    class="absolute -top-6 left-1/2 -translate-x-1/2 font-ui text-sm text-slate-500 font-bold opacity-0 group-hover:opacity-100 transition">30%</span>
+                            </div>
+                            <div class="text-center mt-3 text-sm font-noto text-slate-500">اخلاق</div>
+                        </div>
+                        <div class="w-full h-full flex flex-col justify-end group">
+                            <div
+                                class="bg-slate-50 hover:bg-slate-100 rounded-t-lg transition-all h-[15%] relative border border-slate-200 border-b-0">
+                                <span
+                                    class="absolute -top-6 left-1/2 -translate-x-1/2 font-ui text-sm text-slate-400 font-bold opacity-0 group-hover:opacity-100 transition">15%</span>
+                            </div>
+                            <div class="text-center mt-3 text-sm font-noto text-slate-500">تصوف</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Activity List -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                    <h3 class="text-lg font-bold text-slate-800 mb-6 border-b pb-4 flex justify-between items-center">
+                        حالیہ سرگرمی
+                        <a href="#" class="text-sm font-ui text-emerald-600 hover:underline">سب دیکھیں</a>
+                    </h3>
+                    <div class="space-y-6">
+
+                        <div class="flex gap-4">
+                            <div
+                                class="w-10 h-10 rounded-full bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-sm text-slate-800"><span class="font-bold">مفتی الیاس</span> نے فتویٰ
+                                    #10452 کی حتمی تصدیق کر دی۔</p>
+                                <p class="text-xs text-slate-400 font-ui mt-1">10 min ago</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div
+                                class="w-10 h-10 rounded-full bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 002-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10">
+                                    </path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-sm text-slate-800">نیا سوال موصول ہوا: "زکوٰۃ کی کٹوتی پر کیا حکم ہے؟"
+                                </p>
+                                <p class="text-xs text-slate-400 font-ui mt-1">45 min ago</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div
+                                class="w-10 h-10 rounded-full bg-amber-50 text-amber-500 flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z">
+                                    </path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-sm text-slate-800">AI اسسٹنٹ نے فتویٰ #10453 کا ڈرافٹ تیار کر لیا ہے۔</p>
+                                <p class="text-xs text-slate-400 font-ui mt-1">2 hours ago</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+
+</body>
+
+</html>

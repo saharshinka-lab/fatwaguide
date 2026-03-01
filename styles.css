@@ -1,0 +1,37 @@
+/* فتویٰ گائیڈ - کسٹم ڈیزائن اور رنگ */
+:root {
+    --primary-navy: #0f172a;
+    --emerald-accent: #0b7a4b;
+    --gold-subtle: #c8a34a;
+    --off-white: #f8fafc;
+}
+
+body {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    background-color: var(--off-white);
+    direction: rtl;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+/* خود کار اسلامی پیٹرن جنریٹر (بغیر تصویر کے) */
+.islamic-pattern {
+    background-color: var(--primary-navy);
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0l5 25 25 5-25 5-5 25-5-25-25-5 25-5z' fill='%230b7a4b' fill-opacity='0.1'/%3E%3C/svg%3E");
+    clip-path: ellipse(150% 100% at 50% 0%);
+}
+
+/* محراب والا ڈیزائن */
+.mihrab-frame {
+    border: 2px solid var(--gold-subtle);
+    border-radius: 50% 50% 0 0;
+}
+
+/* Admin Panel Specifics */
+.sidebar { background-color: #0f172a; }
+.stat-card { background: white; border-right: 4px solid #0b7a4b; transition: 0.3s; }
+.stat-card:hover { transform: translateY(-5px); }
+
+/* خودکار گرافک بار */
+.chart-bar { height: 8px; border-radius: 4px; background: #e2e8f0; position: relative; overflow: hidden; }
+.chart-bar-fill { height: 100%; position: absolute; left: 0; top: 0; border-radius: 4px;}
